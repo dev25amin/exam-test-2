@@ -1,61 +1,80 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 📘 Laravel Exam Generator with Gemini AI
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+نظام متكامل لإنشاء وإدارة الامتحانات باستخدام **Laravel 10** و **Google Gemini AI**.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ✨ المميزات
+- 📝 إنشاء امتحانات تلقائية بالاعتماد على الذكاء الاصطناعي (Gemini AI).
+- 🎯 تحديد المستوى الدراسي والمادة وعدد الأسئلة والمدة.
+- 💾 تخزين الامتحانات والأسئلة والإجابات في قاعدة البيانات.
+- ✅ مقارنة الإجابات بذكاء مع مرونة في التصحيح.
+- 📊 عرض النتائج وحساب درجة النجاح.
+- 🔄 نظام احتياطي (Fallback) لتوليد أسئلة محلية عند فشل API.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🏫 المستويات التعليمية المدعومة
+- المرحلة الابتدائية (من الأول إلى السادس).
+- المرحلة الإعدادية (الأول، الثاني، الثالث).
+- المرحلة الثانوية.
+- المرحلة الجامعية.
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 📚 المواد الدراسية
+- اللغة العربية  
+- اللغة الإنجليزية  
+- اللغة الفرنسية  
+- الرياضيات  
+- العلوم  
+- الفيزياء  
+- الكيمياء  
+- التاريخ  
+- الجغرافيا  
+- الفلسفة  
+- الإسلاميات  
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ⚙️ طريقة العمل
+1. يختار المشرف:
+   - المستوى الدراسي.  
+   - المادة.  
+   - عدد الأسئلة (1 – 20).  
+   - مدة الامتحان (5 – 120 دقيقة).  
 
-## Laravel Sponsors
+2. يقوم النظام بطلب توليد الامتحان من **Gemini API**.  
+3. إذا فشل الاتصال، يتم إنشاء أسئلة بديلة محلية.  
+4. تُخزّن الأسئلة والإجابات في قاعدة البيانات.  
+5. الطالب يجيب على الامتحان.  
+6. يتم تصحيح الإجابات آليًا مع حساب نسبة النجاح.  
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
+## 📊 النتائج
+- عدد الأسئلة الكلي.  
+- عدد الإجابات الصحيحة.  
+- النسبة المئوية للنجاح.  
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## 🛠️ التقنية المستخدمة
+- Laravel 10  
+- PHP 8.1+  
+- MySQL  
+- Google Gemini AI API  
+- TailwindCSS (للواجهات)  
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+## 📷 لقطات (Screenshots)
+*(ضع صور هنا لاحقًا مثل: إنشاء امتحان – حل الامتحان – عرض النتائج)*  
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+---
 
-## Security Vulnerabilities
+## 📝 ملاحظات
+- يتطلب مفتاح API صالح من **Google Gemini**.  
+- عند عدم توفر API أو حدوث خطأ، النظام يولد أسئلة fallback بسيطة.  
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
